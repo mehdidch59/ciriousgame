@@ -45,6 +45,6 @@
   "overrides": {
     "vite": "npm:rolldown-vite@7.2.5",
     "@grpc/grpc-js": "^1.14.6",
-    "postcss-selector-parser": "^7.1.7"
+    "postcss-selector-parser": "^7.2.1"
   }
 }
